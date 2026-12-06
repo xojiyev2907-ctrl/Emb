@@ -1,0 +1,8 @@
+{
+  "name": "htte-appeals-bot",
+  "version": "1.0.0",
+  "description": "ҲТТЭ мурожаатлар боти (24/7 сервер)",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "engines": { "node": ">=18" }
+}

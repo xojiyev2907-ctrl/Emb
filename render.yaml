@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: htte-bot
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node bot.js
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: CHANNEL_ID
+        value: "-1005620826616"
+      - key: API_KEY
+        generateValue: true
+      - key: WEBHOOK_SECRET
+        generateValue: true
